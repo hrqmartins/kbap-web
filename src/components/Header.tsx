@@ -40,14 +40,21 @@ export default function Header() {
       )}
 
       {/* Logotipo e Título */}
-      <div className="bg-brand-navy rounded-full p-2 mb-4 shadow-xl border-4 border-brand-cream/50 mt-4 md:mt-0">
-        <img src={logoKbap} alt="K-BAP Korean Fried Chicken" className="w-28 md:w-32 drop-shadow-md" />
+      <div className="animate-zoom-in mt-4 mb-5 rounded-full border-4 border-brand-cream/60 bg-brand-navy p-2 shadow-float-lg md:mt-0">
+        <img
+          src={logoKbap}
+          alt="K-BAP Korean Fried Chicken"
+          className="w-28 drop-shadow-md md:w-32"
+        />
       </div>
-      
-      <h1 className="text-2xl md:text-3xl font-black text-brand-red uppercase tracking-wider italic drop-shadow-sm">
+
+      <h1
+        style={{ animationDelay: '140ms' }}
+        className="animate-fade-in-up text-2xl font-black uppercase italic tracking-wider text-brand-red drop-shadow-sm md:text-4xl"
+      >
         O Verdadeiro
         <br />
-        Frango Frito Coreano
+        <span className="text-brand-navy">Frango Frito Coreano</span>
       </h1>
     </header>
   );
