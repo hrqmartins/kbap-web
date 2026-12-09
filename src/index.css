@@ -4,11 +4,14 @@
 
 html {
   scroll-behavior: smooth;
+  /* Os atalhos do cabeçalho param abaixo da barra fixa do topo (64 px + respiro) */
+  scroll-padding-top: 76px;
   /* Nada de overflow-x aqui: em html/body ele cria um contexto de rolagem
-     que quebra o `position: sticky` da CategoryNav. */
+     que quebra o `position: sticky` do cabeçalho. */
 }
 
 body {
+  background-color: #fdf5e7;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -20,7 +23,7 @@ body {
     transform: translate3d(0, 28px, 0) scale(0.97);
   }
 
-  /* Números tabulares: preços alinham em coluna perfeita */
+  /* Números tabulares: preços e contagem alinham em coluna */
   .tabular {
     font-variant-numeric: tabular-nums;
     font-feature-settings: 'tnum' 1;

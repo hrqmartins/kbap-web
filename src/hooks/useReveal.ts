@@ -56,33 +56,3 @@ export function useReveal<T extends HTMLElement = HTMLDivElement>(options?: {
 
   return { ref, isVisible };
 }
-
-/**
- * Scrollspy: retorna o id da seção atualmente em foco na viewport.
- * Usado pela CategoryNav para destacar a pílula ativa.
- */
-export function useActiveSection(sectionIds: string[], offset = 140) {
-  const [activeId, setActiveId] = useState(sectionIds[0] ?? '');
-
-  useEffect(() => {
-    const handleScroll = () => {
-      let current = sectionIds[0] ?? '';
-
-      for (const id of sectionIds) {
-        const el = document.getElementById(id);
-        if (!el) continue;
-        if (el.getBoundingClientRect().top - offset <= 0) {
-          current = id;
-        }
-      }
-
-      setActiveId(current);
-    };
-
-    handleScroll();
-    window.addEventListener('scroll', handleScroll, { passive: true });
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, [sectionIds, offset]);
-
-  return activeId;
-}

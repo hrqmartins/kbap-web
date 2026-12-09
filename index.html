@@ -2,23 +2,102 @@
 <html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/x-icon" href="/src/assets/Logotipo.png" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#A41A16" />
+
+    <title>K-BAP | Frango frito coreano por encomenda na Freguesia do Ó</title>
+    <meta
+      name="description"
+      content="O verdadeiro frango frito coreano: coxa e sobrecoxa marinadas em especiarias asiáticas e com dupla fritura. Encomende até sexta às 19h e receba no sábado, na Freguesia do Ó e região, em São Paulo."
+    />
+    <link rel="canonical" href="https://kbapchicken.vercel.app/" />
+
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/icone-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!-- Compartilhamento (WhatsApp, Instagram, Facebook) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="K-BAP Korean Fried Chicken" />
+    <meta property="og:url" content="https://kbapchicken.vercel.app/" />
+    <meta property="og:title" content="K-BAP · O verdadeiro frango frito coreano" />
+    <meta
+      property="og:description"
+      content="Marinada asiática e dupla fritura. Encomende até sexta e receba no sábado, na Freguesia do Ó e região."
+    />
+    <meta property="og:image" content="https://kbapchicken.vercel.app/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="K-BAP Korean Fried Chicken: o verdadeiro frango frito coreano, na Freguesia do Ó." />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Dados estruturados para o Google (restaurante, SEO local) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "@id": "https://kbapchicken.vercel.app/#restaurante",
+        "name": "K-BAP Korean Fried Chicken",
+        "alternateName": "K-BAP",
+        "description": "Frango frito coreano por encomenda: coxa e sobrecoxa marinadas em especiarias asiáticas, empanadas no estilo coreano e com dupla fritura. Entregas na Freguesia do Ó e região, em São Paulo.",
+        "url": "https://kbapchicken.vercel.app/",
+        "logo": "https://kbapchicken.vercel.app/icone-512.png",
+        "image": [
+          "https://kbapchicken.vercel.app/og-image.png",
+          "https://kbapchicken.vercel.app/fotos/balde-gochujang-1200.webp",
+          "https://kbapchicken.vercel.app/fotos/balde-karaage-1200.webp"
+        ],
+        "servesCuisine": ["Coreana", "Frango frito coreano"],
+        "priceRange": "$$",
+        "telephone": "+55-11-97679-8541",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "São Paulo",
+          "addressRegion": "SP",
+          "addressCountry": "BR"
+        },
+        "areaServed": {
+          "@type": "Place",
+          "name": "Freguesia do Ó e região, São Paulo - SP"
+        },
+        "hasMenu": "https://kbapchicken.vercel.app/#cardapio",
+        "acceptsReservations": false,
+        "sameAs": ["https://www.instagram.com/kbapchicken/"]
+      }
+    </script>
+
+    <!-- Foto do herói: no computador ela aparece já na primeira tela -->
+    <link
+      rel="preload"
+      as="image"
+      type="image/webp"
+      media="(min-width: 768px)"
+      href="/fotos/balde-gochujang-800.webp"
+      imagesrcset="/fotos/balde-gochujang-480.webp 480w, /fotos/balde-gochujang-800.webp 800w, /fotos/balde-gochujang-1200.webp 1200w"
+      imagesizes="480px"
+    />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap"
       rel="stylesheet"
     />
-
-    <title>K-BAP | O Verdadeiro Frango Frito Coreano - Delivery</title>
-    <meta name="description" content="Peça o autêntico Frango Frito Coreano (K-Chicken) no K-BAP. Crocância irresistível, molhos exclusivos e entrega rápida na Freguesia do Ó e região." />
   </head>
   <body>
-    <!-- É AQUI QUE O REACT É INJETADO -->
     <div id="root"></div>
+    <noscript>
+      <div style="max-width: 36rem; margin: 3rem auto; padding: 0 1.5rem; font-family: system-ui, sans-serif; color: #202020; line-height: 1.6">
+        <h1 style="color: #193256">K-BAP · O verdadeiro frango frito coreano</h1>
+        <p>Marinada asiática e dupla fritura. Somente por encomenda: pedidos até sexta às 19h e entregas no sábado das 18h às 19h, na Freguesia do Ó e região (São Paulo).</p>
+        <p>
+          <a href="https://wa.me/5511976798541" style="color: #a41a16; font-weight: 700">Pedir pelo WhatsApp: (11) 97679-8541</a><br />
+          <a href="https://www.instagram.com/kbapchicken/" style="color: #a41a16; font-weight: 700">Instagram: @kbapchicken</a>
+        </p>
+      </div>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
